@@ -1,0 +1,7 @@
+info:
+  name: StockVoiture
+  type: folder
+  seq: 7
+
+request:
+  auth: inherit

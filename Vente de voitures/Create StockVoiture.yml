@@ -1,0 +1,27 @@
+info:
+  name: Create StockVoiture
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:9002/stock-voitures
+  body:
+    type: json
+    data: |-
+      {
+        "anneeDeFabrication": 2022,
+        "nombrePortes": 4,
+        "nombreSieges": 5,
+        "prixUnitaire": 12500000.0,
+        "moteur": "1.8L 4 cylindres",
+        "quantite": 10,
+        "marqueModeleId": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

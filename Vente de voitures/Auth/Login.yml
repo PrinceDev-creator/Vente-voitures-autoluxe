@@ -1,0 +1,26 @@
+info:
+  name: Login
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:9002/auth/login?role=client
+  params:
+    - name: role
+      value: client
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "email": "jean.dupont@gmail.com",
+        "password": "password123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

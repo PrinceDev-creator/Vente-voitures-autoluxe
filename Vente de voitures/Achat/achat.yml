@@ -1,0 +1,31 @@
+info:
+  name: achat
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:9002/achats/buying
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWFuLmR1cG9udEBnbWFpbC5jb20iLCJpYXQiOjE3NzM2MTg5OTksImV4cCI6MTc3MzcwNTM5OX0.CF0qM6iNHSKJ4a2RHkyOuFpJpAf9hfw1ArVX2LN9DBg
+  body:
+    type: json
+    data: |-
+      {
+        "marque": "Toyota",
+        "modele": "Corolla",
+        "typeConsommation": "ESSENCE",
+        "anneeDeFabrication": 2022,
+        "nombrePortes": 4,
+        "nombreSieges": 5,
+        "moteur": "1.8L 4 cylindres",
+        "quantite": 2
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

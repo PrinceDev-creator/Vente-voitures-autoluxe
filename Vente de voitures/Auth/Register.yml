@@ -1,0 +1,29 @@
+info:
+  name: Register
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:9002/auth/register?role=client
+  params:
+    - name: role
+      value: client
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "email": "jean.dupont@gmail.com",
+        "password": "password123",
+        "name": "Jean-bap Dupont",
+        "phoneNumber": "97000002",
+        "address": "123 Avenue de la République, Cotonou"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
